@@ -1,0 +1,6 @@
+# Requirements
+mediapipe
+opencv-python
+pyserial
+
+flet
